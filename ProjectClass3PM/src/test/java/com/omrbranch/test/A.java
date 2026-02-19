@@ -13,4 +13,13 @@ public class A {
 	private void method3() {
 		System.out.println(" Method 3");
 	}
+	
+	private void method4() {
+		// TODO Auto-generated method stub
+
+	}
+	private void method5() {
+		// TODO Auto-generated method stub
+
+	}
 }
